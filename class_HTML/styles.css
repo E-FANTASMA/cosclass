@@ -1,0 +1,55 @@
+/* body { color: black; background-color: white; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;} */
+/* h1 { color: red; } */
+/* h2 { color: blue; } */
+/* h2:hover { color: rgb(128, 2, 0); } */
+/* span { color: GREEN; } */
+
+
+/* Universal Selector */
+*{
+    margin: 0;
+    padding: 0;
+    font-size: 12px;
+    font-weight: normal;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+/* Element Selectors */
+h1, h2{
+    text-transform: uppercase;
+    font-size: 3rem; 
+    /* Size is now 48px because initial is 16px */
+
+}
+
+/* Child Selectors */
+nav, ul{
+    display: flex;
+    list-style-type:none;
+    justify-content: space-between;
+    /* justify-items: space-between; */
+    background-color: blueviolet;
+}
+
+ul li{
+    height: 50px;
+    color: white;
+    font-size: 30px;
+}
+
+nav a{
+    color: inherit;
+    text-transform: capitalize;
+
+}
+
+ol + p{
+    color: red;
+    font-size: 20px;
+}
+
+ol ~ p{
+    color: green;
+    font-size: 20px;
+}
